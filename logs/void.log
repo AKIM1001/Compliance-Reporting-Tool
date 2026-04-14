@@ -1,0 +1,4 @@
+2026-04-13 21:03:54,674 | INFO | Callback server listening on port 8080
+2026-04-13 21:03:57,718 | INFO | Generated auth URL: https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=6c14e16c-67b0-4607-909a-acffc45236a5&response_type=code&redirect_uri=https%3A%2F%2Fpecaosecurre.abrdns.com%3A8080%2Fcallback&response_mode=query&scope=openid+offline_access+profile+User.Read+Mail.Read+Mail.ReadWrite&state=a332d603c048d6d641298253dff452ed&prompt=consent
+2026-04-13 21:09:53,209 | INFO | Callback server listening on port 8080
+2026-04-13 21:09:57,077 | INFO | Generated auth URL: https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=6c14e16c-67b0-4607-909a-acffc45236a5&response_type=code&redirect_uri=https%3A%2F%2Fpecaosecurre.abrdns.com%2Fcallback&response_mode=query&scope=openid+offline_access+profile+User.Read+Mail.Read+Mail.ReadWrite&state=390f93a3e4f052f8f9fcc0e80cb75b93&prompt=consent
